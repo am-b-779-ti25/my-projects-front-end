@@ -1,0 +1,52 @@
+[
+    {
+        "name": "HTML",
+        "level": 95,
+        "category": "Frontend"
+    },
+    {
+        "name": "CSS",
+        "level": 92,
+        "category": "Frontend"
+    },
+    {
+        "name": "JavaScript",
+        "level": 88,
+        "category": "Frontend"
+    },
+    {
+        "name": "Python",
+        "level": 85,
+        "category": "Backend"
+    },
+    {
+        "name": "Django",
+        "level": 82,
+        "category": "Backend"
+    },
+    {
+        "name": "Full Stack Development",
+        "level": 80,
+        "category": "Development"
+    },
+    {
+        "name": "Software Engineering",
+        "level": 87,
+        "category": "Engineering"
+    },
+    {
+        "name": "Git",
+        "level": 75,
+        "category": "Tools"
+    },
+    {
+        "name": "GitHub",
+        "level": 80,
+        "category": "Tools"
+    },
+    {
+        "name": "Linux",
+        "level": 70,
+        "category": "Operating System"
+    }
+]

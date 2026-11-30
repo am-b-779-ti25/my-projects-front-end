@@ -1,0 +1,112 @@
+/* ========================================
+   SCROLL PROGRESS BAR
+======================================== */
+
+#progress-bar{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:0;
+
+    height:4px;
+
+    z-index:var(--z-header);
+
+    background:var(--gradient-primary);
+
+    box-shadow:
+        0 0 12px var(--primary),
+        0 0 24px var(--primary);
+
+    transition:width .08s linear;
+
+}
+
+/* ========================================
+   GLOW
+======================================== */
+
+#progress-bar::after{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    right:0;
+
+    width:30px;
+
+    height:100%;
+
+    background:#fff;
+
+    filter:blur(8px);
+
+    opacity:.8;
+
+}
+
+/* ========================================
+   CYBER MODE
+======================================== */
+
+html[data-theme="cyber"] #progress-bar{
+
+    background:var(--gradient-cyber);
+
+    box-shadow:
+        0 0 15px #00e5ff,
+        0 0 30px #7c3aed,
+        0 0 45px #2563eb;
+
+}
+
+/* ========================================
+   DARK MODE
+======================================== */
+
+html[data-theme="dark"] #progress-bar{
+
+    box-shadow:
+        0 0 12px var(--primary),
+        0 0 24px var(--primary);
+
+}
+
+/* ========================================
+   ANIMATION
+======================================== */
+
+@keyframes progressGlow{
+
+    0%{
+
+        filter:brightness(1);
+
+    }
+
+    50%{
+
+        filter:brightness(1.5);
+
+    }
+
+    100%{
+
+        filter:brightness(1);
+
+    }
+
+}
+
+#progress-bar{
+
+    animation:progressGlow 2s infinite;
+
+}

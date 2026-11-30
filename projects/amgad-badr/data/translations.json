@@ -1,0 +1,91 @@
+{
+    "en": {
+        "home": "Home",
+        "about": "About",
+        "skills": "Skills",
+        "education": "Education",
+        "services": "Services",
+        "statistics": "Statistics",
+        "timeline": "Timeline",
+        "contact": "Contact",
+
+        "heroGreeting": "Hello, I'm",
+        "heroDescription": "Software Engineering Student & Full Stack Developer.",
+
+        "contactMe": "Contact Me",
+        "mySkills": "My Skills",
+
+        "aboutTitle": "About Me",
+        "aboutDescription": "Passionate Software Engineering student focused on building modern, responsive and scalable web applications using HTML, CSS, JavaScript, Python and Django.",
+
+        "skillsTitle": "My Skills",
+
+        "educationTitle": "Education",
+
+        "servicesTitle": "Services",
+
+        "statisticsTitle": "Statistics",
+
+        "timelineTitle": "Journey",
+
+        "contactTitle": "Contact Me",
+
+        "name": "Name",
+        "country": "Country",
+        "city": "City",
+        "location": "Current Location",
+        "email": "Email",
+        "phone": "Phone",
+        "github": "GitHub",
+        "instagram": "Instagram",
+
+        "send": "Send Message",
+
+        "copyright": "All Rights Reserved."
+    },
+
+    "ar": {
+        "home": "الرئيسية",
+        "about": "نبذة",
+        "skills": "المهارات",
+        "education": "التعليم",
+        "services": "الخدمات",
+        "statistics": "الإحصائيات",
+        "timeline": "المسيرة",
+        "contact": "التواصل",
+
+        "heroGreeting": "مرحباً، أنا",
+        "heroDescription": "طالب هندسة برمجيات ومطور Full Stack.",
+
+        "contactMe": "تواصل معي",
+        "mySkills": "مهاراتي",
+
+        "aboutTitle": "نبذة عني",
+        "aboutDescription": "طالب هندسة برمجيات شغوف بتطوير تطبيقات ويب حديثة وسريعة باستخدام HTML وCSS وJavaScript وPython وDjango.",
+
+        "skillsTitle": "مهاراتي",
+
+        "educationTitle": "التعليم",
+
+        "servicesTitle": "الخدمات",
+
+        "statisticsTitle": "الإحصائيات",
+
+        "timelineTitle": "المسيرة",
+
+        "contactTitle": "تواصل معي",
+
+        "name": "الاسم",
+        "country": "الدولة",
+        "city": "المدينة",
+        "location": "الموقع الحالي",
+        "email": "البريد الإلكتروني",
+        "phone": "الهاتف",
+        "github": "جيت هب",
+        "instagram": "إنستغرام",
+
+        "send": "إرسال",
+
+        "copyright": "جميع الحقوق محفوظة."
+    }
+}

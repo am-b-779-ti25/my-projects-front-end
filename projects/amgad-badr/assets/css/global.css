@@ -1,0 +1,468 @@
+/* ========================================
+   GOOGLE FONT
+======================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap");
+
+/* ========================================
+   BODY
+======================================== */
+
+body{
+
+    font-family:var(--font-main);
+
+    background:var(--bg);
+
+    color:var(--text);
+
+    transition:
+        background var(--normal),
+        color var(--normal);
+
+}
+
+/* ========================================
+   CONTAINER
+======================================== */
+
+.container{
+
+    width:min(92%,var(--container));
+
+    margin-inline:auto;
+
+}
+
+/* ========================================
+   SECTION
+======================================== */
+
+section{
+
+    position:relative;
+
+    padding:120px 0;
+
+}
+
+/* ========================================
+   TITLES
+======================================== */
+
+.section-title{
+
+    font-family:var(--font-title);
+
+    font-size:var(--fs-3xl);
+
+    font-weight:var(--fw-800);
+
+    text-align:center;
+
+    margin-bottom:20px;
+
+}
+
+.section-subtitle{
+
+    max-width:700px;
+
+    margin:0 auto 80px;
+
+    text-align:center;
+
+    color:var(--text-light);
+
+    font-size:var(--fs-lg);
+
+}
+
+/* ========================================
+   TEXT
+======================================== */
+
+p{
+
+    color:var(--text-light);
+
+    line-height:1.8;
+
+}
+
+span{
+
+    display:inline-block;
+
+}
+
+/* ========================================
+   BUTTON
+======================================== */
+
+.btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:10px;
+
+    padding:16px 36px;
+
+    border-radius:var(--radius-round);
+
+    background:var(--gradient-primary);
+
+    color:#fff;
+
+    font-weight:600;
+
+    box-shadow:var(--shadow-md);
+
+    transition:all var(--normal);
+
+}
+
+.btn:hover{
+
+    transform:translateY(-5px)
+              scale(var(--hover-scale));
+
+    box-shadow:var(--shadow-lg);
+
+}
+
+.btn:active{
+
+    transform:scale(var(--click-scale));
+
+}
+
+.btn-outline{
+
+    background:transparent;
+
+    border:2px solid var(--primary);
+
+    color:var(--primary);
+
+}
+
+.btn-outline:hover{
+
+    background:var(--primary);
+
+    color:#fff;
+
+}
+
+/* ========================================
+   CARD
+======================================== */
+
+.card{
+
+    background:var(--card);
+
+    border:1px solid var(--border);
+
+    border-radius:var(--radius-lg);
+
+    box-shadow:var(--shadow-md);
+
+    transition:all var(--normal);
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:var(--shadow-lg);
+
+}
+
+/* ========================================
+   GLASS
+======================================== */
+
+.glass{
+
+    background:var(--glass);
+
+    backdrop-filter:blur(var(--blur));
+
+    -webkit-backdrop-filter:blur(var(--blur));
+
+    border:1px solid rgba(255,255,255,.15);
+
+}
+
+/* ========================================
+   GRID
+======================================== */
+
+.grid{
+
+    display:grid;
+
+}
+
+.grid-2{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:40px;
+
+}
+
+.grid-3{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+/* ========================================
+   FLEX
+======================================== */
+
+.flex{
+
+    display:flex;
+
+}
+
+.flex-center{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.flex-between{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+/* ========================================
+   IMAGE
+======================================== */
+
+.image-cover{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+}
+
+/* ========================================
+   GRADIENT TEXT
+======================================== */
+
+.gradient-text{
+
+    background:var(--gradient-primary);
+
+    -webkit-background-clip:text;
+
+    background-clip:text;
+
+    color:transparent;
+
+}
+
+/* ========================================
+   REVEAL
+======================================== */
+
+.reveal{
+
+    opacity:0;
+
+    transform:translateY(80px);
+
+    transition:1s;
+
+}
+
+.reveal.active{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+/* ========================================
+   HOVER
+======================================== */
+
+.hover-up{
+
+    transition:var(--normal);
+
+}
+
+.hover-up:hover{
+
+    transform:translateY(-8px);
+
+}
+
+/* ========================================
+   SHADOW
+======================================== */
+
+.shadow{
+
+    box-shadow:var(--shadow-lg);
+
+}
+
+/* ========================================
+   BACKGROUND EFFECT
+======================================== */
+
+.background-effect{
+
+    position:fixed;
+
+    inset:0;
+
+    pointer-events:none;
+
+    z-index:-2;
+
+}
+
+.mouse-glow{
+
+    position:fixed;
+
+    width:320px;
+
+    height:320px;
+
+    border-radius:50%;
+
+    background:radial-gradient(circle,
+        rgba(37,99,235,.18),
+        transparent 70%);
+
+    filter:blur(60px);
+
+    pointer-events:none;
+
+    z-index:-1;
+
+}
+
+/* ========================================
+   ANIMATION
+======================================== */
+
+@keyframes float{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-18px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes pulse{
+
+    0%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.04);
+
+    }
+
+    100%{
+
+        transform:scale(1);
+
+    }
+
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media(max-width:992px){
+
+    .grid-2{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .grid-3{
+
+        grid-template-columns:1fr 1fr;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    section{
+
+        padding:90px 0;
+
+    }
+
+    .section-title{
+
+        font-size:2.2rem;
+
+    }
+
+    .grid-3{
+
+        grid-template-columns:1fr;
+
+    }
+
+}

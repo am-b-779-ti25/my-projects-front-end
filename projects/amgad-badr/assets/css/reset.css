@@ -1,0 +1,109 @@
+/* ========================================
+   RESET CSS
+======================================== */
+
+*,
+*::before,
+*::after{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+    -webkit-text-size-adjust:100%;
+}
+
+body{
+    min-height:100vh;
+    text-rendering:optimizeLegibility;
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+    overflow-x:hidden;
+}
+
+img,
+picture,
+svg,
+video,
+canvas{
+    display:block;
+    max-width:100%;
+}
+
+img{
+    user-select:none;
+    -webkit-user-drag:none;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+ul,
+ol{
+    list-style:none;
+}
+
+button,
+input,
+textarea,
+select{
+    border:none;
+    outline:none;
+    background:none;
+    font:inherit;
+}
+
+button{
+    cursor:pointer;
+}
+
+textarea{
+    resize:none;
+}
+
+table{
+    border-collapse:collapse;
+    border-spacing:0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+    font-weight:inherit;
+}
+
+strong{
+    font-weight:700;
+}
+
+em{
+    font-style:italic;
+}
+
+::selection{
+    color:#fff;
+    background:#2563eb;
+}
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:transparent;
+}
+
+::-webkit-scrollbar-thumb{
+    border-radius:999px;
+}
+
+[hidden]{
+    display:none !important;
+}

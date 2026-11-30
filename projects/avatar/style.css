@@ -1,0 +1,314 @@
+@import url('https://fonts.googleapis.com/css2?family=Zeyada&display=swap');
+
+.zeyada-regular {
+  font-family: "Zeyada", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+*{
+    padding: 0;
+    margin: 0;
+
+}
+
+body{
+    background-image: linear-gradient(to right,#01022d,#000);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.container{
+    width: 90%;
+    height: 640px;
+    background-image: 
+    linear-gradient(to right, #01022de5 30%, #00000088),
+    url(avatar.webp);
+    ;
+}
+
+
+.container:hover{
+    background-image: 
+    linear-gradient(to right, #01022de5 30%, transparent),
+    url(avatar.webp);
+}
+
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+
+}
+
+.logo{
+    font-size: 30px;
+    text-transform: uppercase;
+
+}
+
+a{
+    color: white;
+    text-decoration: none;
+
+}
+
+ul{
+    width: 60%;
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+ul a{
+    border-bottom: solid 2px transparent;
+}
+
+ul a:hover{
+    border-bottom-color: white;
+
+}
+
+.content{
+    background-position: center;
+    color: white;
+    width: 50%;
+    margin-top: 50px;
+    padding: 30px;
+}
+
+
+.content h2{
+    font-size: 100px;
+    text-transform: uppercase;
+}
+
+.content p{
+    letter-spacing: 3px;
+    width: 350px;
+    padding: 20px 0;
+
+
+}
+
+.container button{
+    font-size: 30px;
+    padding: 6px 10px;
+    border-radius: 10px;
+    border: solid 2px transparent;
+    cursor: pointer;
+
+
+}
+button:hover{
+    background-color: transparent;
+    border-color: white;
+    color: white;
+}
+
+/* Responsive layout adjustments; original design, colors and content are preserved. */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    min-width: 320px;
+}
+
+body {
+    min-height: 100vh;
+    min-height: 100svh;
+    height: auto;
+    padding: 24px 0;
+}
+
+.container {
+    min-height: 640px;
+    height: auto;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+header {
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+header ul {
+    flex-wrap: wrap;
+    gap: 12px 22px;
+}
+
+header ul li a {
+    display: inline-block;
+    padding: 8px 2px;
+}
+
+.content {
+    max-width: 620px;
+    width: 55%;
+}
+
+.content h2 {
+    font-size: clamp(52px, 8vw, 100px);
+    line-height: 1.05;
+    overflow-wrap: anywhere;
+}
+
+.content p {
+    width: min(100%, 350px);
+    max-width: 100%;
+    letter-spacing: clamp(1px, .25vw, 3px);
+    line-height: 1.65;
+}
+
+.container button {
+    max-width: 100%;
+    font-size: clamp(18px, 3vw, 30px);
+}
+
+@media (max-width: 900px) {
+    .container {
+        width: 94%;
+        min-height: 620px;
+        background-position: 58% center;
+    }
+
+    header {
+        align-items: flex-start;
+    }
+
+    header ul {
+        width: auto;
+        flex: 1 1 65%;
+        justify-content: flex-end;
+    }
+
+    .content {
+        width: min(65%, 560px);
+        margin-top: 58px;
+        padding: 26px;
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 12px 0;
+        align-items: stretch;
+    }
+
+    .container {
+        width: 96%;
+        min-height: calc(100svh - 24px);
+        background-position: 62% center;
+        background-image:
+            linear-gradient(to right, #01022df2 0%, #01022dc9 58%, #00000055 100%),
+            url(avatar.webp);
+    }
+
+    .container:hover {
+        background-image:
+            linear-gradient(to right, #01022df2 0%, #01022dc9 58%, #00000055 100%),
+            url(avatar.webp);
+    }
+
+    header {
+        padding: 18px 16px;
+        align-items: center;
+    }
+
+    .logo {
+        font-size: 27px;
+    }
+
+    header ul {
+        flex: 1 1 100%;
+        width: 100%;
+        justify-content: flex-start;
+        gap: 5px 17px;
+    }
+
+    header ul li a {
+        font-size: 14px;
+        padding: 7px 0;
+    }
+
+    .content {
+        width: 100%;
+        max-width: 520px;
+        margin-top: clamp(35px, 9vh, 85px);
+        padding: 22px 20px 35px;
+    }
+
+    .content h2 {
+        font-size: clamp(48px, 15vw, 76px);
+    }
+
+    .content p {
+        width: 100%;
+        font-size: 14px;
+        letter-spacing: 1px;
+        padding: 16px 0 22px;
+    }
+
+    .container button {
+        font-size: 19px;
+        padding: 9px 15px;
+    }
+}
+
+@media (max-width: 360px) {
+    header ul {
+        gap: 4px 12px;
+    }
+
+    header ul li a {
+        font-size: 13px;
+    }
+
+    .content {
+        padding-inline: 16px;
+    }
+}
+
+@media (max-height: 520px) and (orientation: landscape) {
+    body {
+        align-items: flex-start;
+    }
+
+    .container {
+        min-height: 520px;
+    }
+
+    .content {
+        margin-top: 18px;
+        padding-top: 12px;
+    }
+
+    .content h2 {
+        font-size: clamp(42px, 8vh, 64px);
+    }
+
+    .content p {
+        padding: 10px 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+    }
+}

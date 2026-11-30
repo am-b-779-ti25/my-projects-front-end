@@ -1,0 +1,87 @@
+/* ========================================
+   LIGHT THEME
+======================================== */
+
+html[data-theme="light"]{
+
+    --bg:#ffffff;
+
+    --surface:#f8fafc;
+
+    --card:#ffffff;
+
+    --glass:rgba(255,255,255,.18);
+
+    --text:#111827;
+
+    --text-light:#4b5563;
+
+    --text-muted:#9ca3af;
+
+    --border:#e5e7eb;
+
+    --primary:#2563eb;
+
+    --secondary:#8b5cf6;
+
+    --accent:#06b6d4;
+
+    --gradient-primary:
+    linear-gradient(
+        135deg,
+        #2563eb,
+        #8b5cf6
+    );
+
+    --glow:
+    0 0 25px rgba(37,99,235,.35);
+
+}
+
+/* ========================================
+   BODY
+======================================== */
+
+html[data-theme="light"] body{
+
+    background:var(--bg);
+
+    color:var(--text);
+
+}
+
+/* ========================================
+   SELECTION
+======================================== */
+
+html[data-theme="light"] ::selection{
+
+    background:var(--primary);
+
+    color:#fff;
+
+}
+
+/* ========================================
+   SCROLLBAR
+======================================== */
+
+html[data-theme="light"] ::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+html[data-theme="light"] ::-webkit-scrollbar-track{
+
+    background:#eef2ff;
+
+}
+
+html[data-theme="light"] ::-webkit-scrollbar-thumb{
+
+    background:var(--gradient-primary);
+
+    border-radius:999px;
+
+}

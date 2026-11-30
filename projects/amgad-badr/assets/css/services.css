@@ -1,0 +1,177 @@
+/* ========================================
+   SERVICES
+======================================== */
+
+#services{
+
+    position:relative;
+
+}
+
+.services-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+    margin-top:70px;
+
+}
+
+/* ========================================
+   CARD
+======================================== */
+
+.service-card{
+
+    position:relative;
+
+    padding:40px 30px;
+
+    background:var(--card);
+
+    border:1px solid var(--border);
+
+    border-radius:var(--radius-lg);
+
+    text-align:center;
+
+    overflow:hidden;
+
+    transition:var(--normal);
+
+    box-shadow:var(--shadow-md);
+
+}
+
+.service-card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:var(--shadow-lg);
+
+}
+
+/* ========================================
+   TOP LINE
+======================================== */
+
+.service-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:5px;
+
+    background:var(--gradient-primary);
+
+}
+
+/* ========================================
+   ICON
+======================================== */
+
+.service-icon{
+
+    width:90px;
+
+    height:90px;
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:50%;
+
+    background:var(--gradient-primary);
+
+    color:#fff;
+
+    font-size:2.5rem;
+
+    box-shadow:var(--glow);
+
+    margin-bottom:30px;
+
+    transition:.4s;
+
+}
+
+.service-card:hover .service-icon{
+
+    transform:rotate(360deg) scale(1.1);
+
+}
+
+/* ========================================
+   TITLE
+======================================== */
+
+.service-card h3{
+
+    font-size:1.4rem;
+
+    font-weight:700;
+
+    margin-bottom:15px;
+
+}
+
+/* ========================================
+   TEXT
+======================================== */
+
+.service-card p{
+
+    line-height:1.8;
+
+    color:var(--text-light);
+
+}
+
+/* ========================================
+   BUTTON
+======================================== */
+
+.service-card .btn{
+
+    margin-top:30px;
+
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media(max-width:992px){
+
+    .services-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .services-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}

@@ -1,0 +1,163 @@
+/* ========================================
+   STATISTICS
+======================================== */
+
+#statistics{
+
+    background:var(--surface);
+
+    position:relative;
+
+}
+
+.statistics-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:30px;
+
+    margin-top:70px;
+
+}
+
+/* ========================================
+   CARD
+======================================== */
+
+.stat-card{
+
+    position:relative;
+
+    padding:40px 25px;
+
+    text-align:center;
+
+    border-radius:var(--radius-lg);
+
+    background:var(--card);
+
+    border:1px solid var(--border);
+
+    box-shadow:var(--shadow-md);
+
+    overflow:hidden;
+
+    transition:var(--normal);
+
+}
+
+.stat-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:var(--shadow-lg);
+
+}
+
+.stat-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:5px;
+
+    background:var(--gradient-primary);
+
+}
+
+/* ========================================
+   ICON
+======================================== */
+
+.stat-icon{
+
+    width:75px;
+
+    height:75px;
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:50%;
+
+    background:var(--gradient-primary);
+
+    color:#fff;
+
+    font-size:2rem;
+
+    margin-bottom:25px;
+
+    box-shadow:var(--glow);
+
+}
+
+/* ========================================
+   NUMBER
+======================================== */
+
+.stat-number{
+
+    font-size:3rem;
+
+    font-weight:800;
+
+    font-family:var(--font-title);
+
+    color:var(--primary);
+
+    margin-bottom:10px;
+
+}
+
+/* ========================================
+   TITLE
+======================================== */
+
+.stat-title{
+
+    font-size:1rem;
+
+    font-weight:600;
+
+    color:var(--text-light);
+
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media(max-width:1100px){
+
+    .statistics-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .statistics-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}

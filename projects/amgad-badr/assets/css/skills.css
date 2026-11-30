@@ -1,0 +1,239 @@
+/* ========================================
+   SKILLS
+======================================== */
+
+#skills{
+
+    position:relative;
+
+}
+
+.skills-container{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:60px;
+
+    align-items:start;
+
+}
+
+/* ========================================
+   LEFT
+======================================== */
+
+.skills-content{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:25px;
+
+}
+
+.skills-content h2{
+
+    font-family:var(--font-title);
+
+    font-size:var(--fs-3xl);
+
+    font-weight:800;
+
+}
+
+.skills-content p{
+
+    line-height:1.9;
+
+}
+
+/* ========================================
+   RIGHT
+======================================== */
+
+.skills-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:28px;
+
+}
+
+/* ========================================
+   ITEM
+======================================== */
+
+.skill{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:12px;
+
+}
+
+.skill-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.skill-header h4{
+
+    font-size:1rem;
+
+    font-weight:700;
+
+}
+
+.skill-header span{
+
+    font-weight:600;
+
+    color:var(--primary);
+
+}
+
+/* ========================================
+   BAR
+======================================== */
+
+.skill-bar{
+
+    width:100%;
+
+    height:12px;
+
+    border-radius:999px;
+
+    background:var(--surface);
+
+    overflow:hidden;
+
+    box-shadow:inset 0 0 10px rgba(0,0,0,.08);
+
+}
+
+.skill-progress{
+
+    width:0;
+
+    height:100%;
+
+    border-radius:999px;
+
+    background:var(--gradient-primary);
+
+    box-shadow:var(--glow);
+
+    transition:width 2s ease;
+
+}
+
+/* ========================================
+   CARDS
+======================================== */
+
+.skills-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+    margin-top:80px;
+
+}
+
+.skill-card{
+
+    padding:35px 25px;
+
+    text-align:center;
+
+    border-radius:var(--radius-lg);
+
+    background:var(--card);
+
+    border:1px solid var(--border);
+
+    box-shadow:var(--shadow-md);
+
+    transition:var(--normal);
+
+}
+
+.skill-card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:var(--shadow-lg);
+
+}
+
+.skill-card i{
+
+    font-size:3rem;
+
+    color:var(--primary);
+
+    margin-bottom:20px;
+
+}
+
+.skill-card h3{
+
+    margin-bottom:12px;
+
+    font-size:1.15rem;
+
+    font-weight:700;
+
+}
+
+.skill-card p{
+
+    font-size:.95rem;
+
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media(max-width:992px){
+
+    .skills-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .skills-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .skills-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}

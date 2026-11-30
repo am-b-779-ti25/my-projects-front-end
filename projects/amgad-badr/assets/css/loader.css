@@ -1,0 +1,282 @@
+/* ========================================
+   LOADER
+======================================== */
+
+#loader{
+
+    position:fixed;
+
+    inset:0;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:var(--bg);
+
+    z-index:var(--z-loader);
+
+    transition:opacity .8s ease,
+               visibility .8s ease;
+
+}
+
+#loader.hide{
+
+    opacity:0;
+
+    visibility:hidden;
+
+}
+
+/* ========================================
+   LOADER CONTENT
+======================================== */
+
+.loader{
+
+    position:relative;
+
+    width:120px;
+
+    height:120px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+/* ========================================
+   RINGS
+======================================== */
+
+.loader span{
+
+    position:absolute;
+
+    inset:0;
+
+    border-radius:50%;
+
+    border:3px solid transparent;
+
+    animation:spin linear infinite;
+
+}
+
+.loader span:nth-child(1){
+
+    border-top-color:var(--primary);
+
+    animation-duration:1.2s;
+
+}
+
+.loader span:nth-child(2){
+
+    inset:12px;
+
+    border-right-color:var(--secondary);
+
+    animation-duration:1.8s;
+
+}
+
+.loader span:nth-child(3){
+
+    inset:24px;
+
+    border-bottom-color:var(--accent);
+
+    animation-duration:2.4s;
+
+}
+
+/* ========================================
+   CENTER
+======================================== */
+
+.loader .center{
+
+    width:18px;
+
+    height:18px;
+
+    border-radius:50%;
+
+    background:var(--primary);
+
+    box-shadow:var(--glow);
+
+    animation:pulse 1.5s infinite;
+
+}
+
+/* ========================================
+   TEXT
+======================================== */
+
+.loader-text{
+
+    position:absolute;
+
+    bottom:-55px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    font-size:.9rem;
+
+    font-weight:600;
+
+    letter-spacing:4px;
+
+    color:var(--text-light);
+
+    white-space:nowrap;
+
+    animation:fadeText 1.5s infinite;
+
+}
+
+/* ========================================
+   PARTICLES
+======================================== */
+
+.loader::before,
+
+.loader::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:12px;
+
+    height:12px;
+
+    border-radius:50%;
+
+    background:var(--primary);
+
+    filter:blur(1px);
+
+}
+
+.loader::before{
+
+    top:-8px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    animation:orbit1 2s linear infinite;
+
+}
+
+.loader::after{
+
+    bottom:-8px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    animation:orbit2 2s linear infinite;
+
+}
+
+/* ========================================
+   KEYFRAMES
+======================================== */
+
+@keyframes spin{
+
+    from{
+
+        transform:rotate(0);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+@keyframes orbit1{
+
+    0%{
+
+        transform:rotate(0deg)
+                  translateX(60px);
+
+    }
+
+    100%{
+
+        transform:rotate(360deg)
+                  translateX(60px);
+
+    }
+
+}
+
+@keyframes orbit2{
+
+    0%{
+
+        transform:rotate(360deg)
+                  translateX(60px);
+
+    }
+
+    100%{
+
+        transform:rotate(0deg)
+                  translateX(60px);
+
+    }
+
+}
+
+@keyframes fadeText{
+
+    0%,100%{
+
+        opacity:.3;
+
+    }
+
+    50%{
+
+        opacity:1;
+
+    }
+
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media(max-width:768px){
+
+    .loader{
+
+        width:90px;
+
+        height:90px;
+
+    }
+
+}

@@ -15,6 +15,7 @@
     "category": "Healthcare"
   },
 
+
   {
     "id": 2,
     "name": {
@@ -82,7 +83,6 @@
     "category": "Finance"
   },
 
-  
 
   {
     "id": 6,
@@ -98,10 +98,142 @@
     "projectUrl": "projects/smart-todo/index.html",
     "githubUrl": "",
     "category": "Productivity"
+  },
+
+
+  {
+    "id": 7,
+    "name": {
+      "en": "CalcNova — Smart Calculator Suite",
+      "ar": "كالك نوفا — الحاسبة الذكية"
+    },
+    "description": {
+      "en": "A modern all-in-one calculator suite featuring standard, scientific, BMI, mortgage, and salary calculators in a responsive Arabic interface.",
+      "ar": "مجموعة حاسبات ذكية متكاملة تشمل الحاسبة العادية والعلمية، وحاسبة مؤشر كتلة الجسم، والتمويل العقاري، والرواتب، بواجهة عربية عصرية ومتجاوبة."
+    },
+    "image": "assets/images/calcnova.png",
+    "projectUrl": "projects/calcnova/index.html",
+    "githubUrl": "",
+    "category": "Utilities"
+  },
+
+
+  {
+    "id": 8,
+    "name": {
+      "en": "Amgad Badr — Developer Portfolio",
+      "ar": "أمجد بدر — معرض أعمال مطور البرمجيات"
+    },
+    "description": {
+      "en": "A professional software engineer portfolio showcasing technical skills, education, development services, professional statistics, career timeline, and contact information.",
+      "ar": "معرض أعمال احترافي لمهندس برمجيات يعرض المهارات التقنية والمؤهلات التعليمية والخدمات البرمجية والإحصائيات المهنية والمسيرة المهنية ومعلومات التواصل."
+    },
+    "image": "assets/images/amgad-badr.png",
+    "projectUrl": "projects/amgad-badr/index.html",
+    "githubUrl": "",
+    "category": "Portfolio"
+  },
+
+
+  {
+    "id": 9,
+    "name": {
+      "en": "Netlify Project 1",
+      "ar": "مشروع Netlify الأول"
+    },
+    "description": {
+      "en": "An independently hosted web project, available directly on Netlify.",
+      "ar": "مشروع ويب مستقل مستضاف على Netlify ويمكن الوصول إليه مباشرة عبر الرابط."
+    },
+    "image": "assets/images/netlify-project-1.png",
+    "projectUrl": "https://admirable-youtiao-a1fe1e.netlify.app/",
+    "githubUrl": "",
+    "category": "Web Applications"
+  },
+
+
+  {
+    "id": 10,
+    "name": {
+      "en": "Netlify Project 2",
+      "ar": "مشروع Netlify الثاني"
+    },
+    "description": {
+      "en": "An independently hosted web project, available directly on Netlify.",
+      "ar": "مشروع ويب مستقل مستضاف على Netlify ويمكن الوصول إليه مباشرة عبر الرابط."
+    },
+    "image": "assets/images/netlify-project-2.png",
+    "projectUrl": "https://clinquant-caramel-2fa1ab.netlify.app/",
+    "githubUrl": "",
+    "category": "Web Applications"
+  },
+
+  {
+    "id": 11,
+    "name": {
+      "en": "Avatar Landing Page",
+      "ar": "صفحة أفاتار"
+    },
+    "description": {
+      "en": "A responsive cinematic landing page featuring an immersive Avatar-inspired background, navigation menu, and interactive visual presentation.",
+      "ar": "صفحة هبوط سينمائية متجاوبة تتميز بخلفية مستوحاة من عالم أفاتار وقائمة تنقل وعرض بصري تفاعلي."
+    },
+    "image": "assets/images/avatar.png",
+    "projectUrl": "projects/avatar/index.html",
+    "githubUrl": "",
+    "category": "Creative"
+  },
+
+
+  {
+    "id": 12,
+    "name": {
+      "en": "Creative Planet Menu",
+      "ar": "قائمة الكواكب الإبداعية"
+    },
+    "description": {
+      "en": "An interactive space-themed navigation menu featuring the Sun and planets with animated hover effects and a beautiful starry background.",
+      "ar": "قائمة تنقل تفاعلية بطابع فضائي تعرض الشمس والكواكب مع تأثيرات حركية وخلفية جميلة مرصعة بالنجوم."
+    },
+    "image": "assets/images/creative-menu.png",
+    "projectUrl": "projects/creative menu/index.html",
+    "githubUrl": "",
+    "category": "UI Design"
+  },
+
+
+  {
+    "id": 13,
+    "name": {
+      "en": "Admin Dashboard",
+      "ar": "لوحة التحكم الإدارية"
+    },
+    "description": {
+      "en": "A responsive admin dashboard featuring a collapsible navigation sidebar, statistics cards, and an organized product management table.",
+      "ar": "لوحة تحكم إدارية متجاوبة تتضمن قائمة جانبية قابلة للتوسيع وبطاقات إحصائية وجدولًا منظمًا لإدارة المنتجات."
+    },
+    "image": "assets/images/dashboard.png",
+    "projectUrl": "projects/dashboard/index.html",
+    "githubUrl": "",
+    "category": "Dashboard"
+  },
+
+  
+  {
+    "id": 14,
+    "name": {
+      "en": "Forma — Responsive Sign-Up Form",
+      "ar": "Forma — نموذج تسجيل متجاوب"
+    },
+    "description": {
+      "en": "A premium responsive registration form featuring personal information fields, email validation, password visibility control, and an elegant dark interface.",
+      "ar": "نموذج تسجيل متجاوب بتصميم احترافي يتضمن حقول المعلومات الشخصية والتحقق من البريد الإلكتروني وإظهار كلمة المرور وواجهة داكنة أنيقة."
+    },
+    "image": "assets/images/responsive-form.png",
+    "projectUrl": "projects/responsive-form/index.html",
+    "githubUrl": "",
+    "category": "UI Design"
   }
-
-
-
 
 
 

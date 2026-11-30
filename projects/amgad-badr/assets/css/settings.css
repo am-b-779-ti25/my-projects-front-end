@@ -1,0 +1,393 @@
+/* ========================================
+   SETTINGS PANEL
+======================================== */
+
+#settings-panel{
+
+    position:fixed;
+
+    top:0;
+
+    right:-380px;
+
+    width:380px;
+
+    height:100vh;
+
+    padding:30px;
+
+    background:var(--card);
+
+    border-left:1px solid var(--border);
+
+    box-shadow:var(--shadow-lg);
+
+    overflow-y:auto;
+
+    transition:.4s;
+
+    z-index:var(--z-settings);
+
+}
+
+#settings-panel.active{
+
+    right:0;
+
+}
+
+/* ========================================
+   HEADER
+======================================== */
+
+.settings-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:35px;
+
+}
+
+.settings-header h2{
+
+    font-family:var(--font-title);
+
+    font-size:1.6rem;
+
+    font-weight:800;
+
+}
+
+.settings-close{
+
+    width:42px;
+
+    height:42px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:50%;
+
+    background:var(--surface);
+
+    transition:var(--normal);
+
+}
+
+.settings-close:hover{
+
+    background:var(--danger);
+
+    color:#fff;
+
+}
+
+/* ========================================
+   SECTION
+======================================== */
+
+.settings-group{
+
+    margin-bottom:35px;
+
+}
+
+.settings-group h3{
+
+    margin-bottom:18px;
+
+    font-size:1rem;
+
+    font-weight:700;
+
+}
+
+/* ========================================
+   THEME
+======================================== */
+
+.theme-options{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:15px;
+
+}
+
+.theme-card{
+
+    padding:18px;
+
+    border-radius:var(--radius-md);
+
+    background:var(--surface);
+
+    border:2px solid transparent;
+
+    text-align:center;
+
+    cursor:pointer;
+
+    transition:var(--normal);
+
+}
+
+.theme-card:hover{
+
+    transform:translateY(-5px);
+
+    border-color:var(--primary);
+
+}
+
+.theme-card.active{
+
+    border-color:var(--primary);
+
+    box-shadow:var(--glow);
+
+}
+
+/* ========================================
+   LANGUAGE
+======================================== */
+
+.language-options{
+
+    display:flex;
+
+    gap:15px;
+
+}
+
+.language-btn{
+
+    flex:1;
+
+    padding:14px;
+
+    border-radius:var(--radius-md);
+
+    background:var(--surface);
+
+    border:2px solid transparent;
+
+    font-weight:600;
+
+    transition:var(--normal);
+
+}
+
+.language-btn:hover,
+
+.language-btn.active{
+
+    background:var(--primary);
+
+    color:#fff;
+
+}
+
+/* ========================================
+   COLOR PICKER
+======================================== */
+
+.color-list{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:12px;
+
+}
+
+.color-item{
+
+    width:36px;
+
+    height:36px;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    border:3px solid #fff;
+
+    box-shadow:var(--shadow-sm);
+
+    transition:var(--normal);
+
+}
+
+.color-item:hover{
+
+    transform:scale(1.15);
+
+}
+
+.color-item.active{
+
+    transform:scale(1.2);
+
+    box-shadow:var(--shadow-lg);
+
+}
+
+/* ========================================
+   SWITCH
+======================================== */
+
+.setting-item{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:18px;
+
+}
+
+.switch{
+
+    position:relative;
+
+    width:56px;
+
+    height:30px;
+
+}
+
+.switch input{
+
+    display:none;
+
+}
+
+.slider{
+
+    position:absolute;
+
+    inset:0;
+
+    border-radius:999px;
+
+    background:#bdbdbd;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.slider::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:22px;
+
+    height:22px;
+
+    left:4px;
+
+    top:4px;
+
+    border-radius:50%;
+
+    background:#fff;
+
+    transition:.3s;
+
+}
+
+.switch input:checked + .slider{
+
+    background:var(--primary);
+
+}
+
+.switch input:checked + .slider::before{
+
+    transform:translateX(26px);
+
+}
+
+/* ========================================
+   BUTTON
+======================================== */
+
+.settings-reset{
+
+    width:100%;
+
+    margin-top:20px;
+
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media(max-width:768px){
+
+    #settings-panel{
+
+        width:100%;
+
+        right:-100%;
+
+    }
+
+}
+
+#settings-toggle{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:25px;
+
+    width:60px;
+
+    height:60px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:var(--gradient-primary);
+
+    color:#fff;
+
+    font-size:24px;
+
+    cursor:pointer;
+
+    z-index:9999;
+
+    box-shadow:var(--shadow-lg);
+
+    transition:.3s;
+
+}
+
+#settings-toggle:hover{
+
+    transform:rotate(180deg) scale(1.1);
+
+}

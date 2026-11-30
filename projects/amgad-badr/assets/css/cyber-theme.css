@@ -1,0 +1,213 @@
+/* ========================================
+   CYBER THEME
+======================================== */
+
+html[data-theme="cyber"]{
+
+    --bg:#050816;
+
+    --surface:#0b1120;
+
+    --card:#111827;
+
+    --glass:rgba(0,255,255,.08);
+
+    --text:#f8fafc;
+
+    --text-light:#cbd5e1;
+
+    --text-muted:#94a3b8;
+
+    --border:rgba(0,255,255,.18);
+
+    --primary:#00e5ff;
+
+    --secondary:#7c3aed;
+
+    --accent:#22d3ee;
+
+    --gradient-primary:
+    linear-gradient(
+        135deg,
+        #00e5ff,
+        #7c3aed,
+        #2563eb
+    );
+
+    --gradient-cyber:
+    linear-gradient(
+        135deg,
+        #00e5ff,
+        #7c3aed,
+        #2563eb
+    );
+
+    --glow:
+        0 0 15px #00e5ff,
+        0 0 35px rgba(0,229,255,.5),
+        0 0 60px rgba(124,58,237,.45);
+
+}
+
+/* ========================================
+   BODY
+======================================== */
+
+html[data-theme="cyber"] body{
+
+    background:
+        radial-gradient(circle at top left,#00e5ff15,transparent 35%),
+        radial-gradient(circle at bottom right,#7c3aed18,transparent 35%),
+        var(--bg);
+
+    color:var(--text);
+
+}
+
+/* ========================================
+   HEADER
+======================================== */
+
+html[data-theme="cyber"] #header.scrolled{
+
+    background:rgba(5,8,22,.72);
+
+    backdrop-filter:blur(24px);
+
+}
+
+/* ========================================
+   CARDS
+======================================== */
+
+html[data-theme="cyber"] .card,
+
+html[data-theme="cyber"] .service-card,
+
+html[data-theme="cyber"] .timeline-card,
+
+html[data-theme="cyber"] .education-card,
+
+html[data-theme="cyber"] .stat-card,
+
+html[data-theme="cyber"] .contact-form,
+
+html[data-theme="cyber"] .contact-item,
+
+html[data-theme="cyber"] .info-card,
+
+html[data-theme="cyber"] .skill-card{
+
+    background:var(--card);
+
+    border:1px solid var(--border);
+
+    box-shadow:var(--glow);
+
+}
+
+/* ========================================
+   BUTTON
+======================================== */
+
+html[data-theme="cyber"] .btn{
+
+    background:var(--gradient-cyber);
+
+    box-shadow:var(--glow);
+
+}
+
+html[data-theme="cyber"] .btn-outline{
+
+    background:transparent;
+
+    border:2px solid var(--primary);
+
+    color:var(--primary);
+
+}
+
+html[data-theme="cyber"] .btn-outline:hover{
+
+    background:var(--primary);
+
+    color:#050816;
+
+}
+
+/* ========================================
+   INPUT
+======================================== */
+
+html[data-theme="cyber"] input,
+
+html[data-theme="cyber"] textarea{
+
+    background:var(--surface);
+
+    border:1px solid var(--border);
+
+    color:var(--text);
+
+}
+
+/* ========================================
+   LINKS
+======================================== */
+
+html[data-theme="cyber"] a:hover{
+
+    color:var(--primary);
+
+}
+
+/* ========================================
+   SCROLLBAR
+======================================== */
+
+html[data-theme="cyber"] ::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+html[data-theme="cyber"] ::-webkit-scrollbar-track{
+
+    background:#050816;
+
+}
+
+html[data-theme="cyber"] ::-webkit-scrollbar-thumb{
+
+    background:var(--gradient-cyber);
+
+    border-radius:999px;
+
+}
+
+/* ========================================
+   SELECTION
+======================================== */
+
+html[data-theme="cyber"] ::selection{
+
+    background:#00e5ff;
+
+    color:#050816;
+
+}
+
+/* ========================================
+   BACKGROUND EFFECT
+======================================== */
+
+html[data-theme="cyber"] .background-effect{
+
+    background:
+        radial-gradient(circle at 20% 20%,rgba(0,229,255,.08),transparent 30%),
+        radial-gradient(circle at 80% 80%,rgba(124,58,237,.12),transparent 35%);
+
+    animation:gradientMove 10s linear infinite;
+
+}

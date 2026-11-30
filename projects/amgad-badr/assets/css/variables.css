@@ -1,0 +1,145 @@
+/* ========================================
+   VARIABLES
+======================================== */
+
+:root{
+
+    /* Colors */
+
+    --primary:#2563eb;
+    --primary-light:#3b82f6;
+    --primary-dark:#1d4ed8;
+
+    --secondary:#8b5cf6;
+    --accent:#06b6d4;
+
+    --success:#22c55e;
+    --warning:#f59e0b;
+    --danger:#ef4444;
+
+    /* Background */
+
+    --bg:#ffffff;
+    --surface:#f8fafc;
+    --card:#ffffff;
+    --glass:rgba(255,255,255,.15);
+
+    /* Text */
+
+    --text:#111827;
+    --text-light:#4b5563;
+    --text-muted:#9ca3af;
+
+    /* Border */
+
+    --border:#e5e7eb;
+
+    /* Gradients */
+
+    --gradient-primary:
+    linear-gradient(
+        135deg,
+        #2563eb,
+        #8b5cf6
+    );
+
+    --gradient-cyber:
+    linear-gradient(
+        135deg,
+        #00e5ff,
+        #7c3aed,
+        #2563eb
+    );
+
+    /* Glow */
+
+    --glow:
+    0 0 25px rgba(37,99,235,.45);
+
+    --glow-purple:
+    0 0 30px rgba(124,58,237,.45);
+
+    /* Shadows */
+
+    --shadow-sm:
+    0 4px 10px rgba(0,0,0,.08);
+
+    --shadow-md:
+    0 10px 30px rgba(0,0,0,.12);
+
+    --shadow-lg:
+    0 20px 50px rgba(0,0,0,.18);
+
+    /* Radius */
+
+    --radius-sm:8px;
+    --radius-md:16px;
+    --radius-lg:24px;
+    --radius-xl:40px;
+    --radius-round:999px;
+
+    /* Fonts */
+
+    --font-main:
+    "Poppins",
+    sans-serif;
+
+    --font-title:
+    "Montserrat",
+    sans-serif;
+
+    /* Font Sizes */
+
+    --fs-xs:.75rem;
+    --fs-sm:.9rem;
+    --fs-md:1rem;
+    --fs-lg:1.2rem;
+    --fs-xl:1.5rem;
+    --fs-2xl:2rem;
+    --fs-3xl:3rem;
+    --fs-4xl:4.5rem;
+
+    /* Font Weight */
+
+    --fw-300:300;
+    --fw-400:400;
+    --fw-500:500;
+    --fw-600:600;
+    --fw-700:700;
+    --fw-800:800;
+
+    /* Layout */
+
+    --container:1400px;
+    --header-height:80px;
+
+    /* Blur */
+
+    --blur:20px;
+
+    /* Transition */
+
+    --fast:.2s;
+    --normal:.35s;
+    --slow:.6s;
+
+    /* Scale */
+
+    --hover-scale:1.05;
+    --click-scale:.96;
+
+    /* Cursor */
+
+    --cursor-dot:10px;
+    --cursor-outline:40px;
+
+    /* Z-index */
+
+    --z-loader:99999;
+    --z-cursor:9999;
+    --z-settings:9000;
+    --z-header:8000;
+    --z-menu:7000;
+    --z-overlay:6000;
+
+}
