@@ -98,6 +98,22 @@
     "projectUrl": "projects/smart-todo/index.html",
     "githubUrl": "",
     "category": "Productivity"
+  },
+
+  {
+  "id": 7,
+  "name": {
+    "en": "CalcNova — Smart Calculator Suite",
+    "ar": "كالك نوفا — الحاسبة الذكية"
+  },
+  "description": {
+    "en": "A modern all-in-one calculator suite featuring standard, scientific, BMI, mortgage, and salary calculators in a responsive Arabic interface.",
+    "ar": "مجموعة حاسبات ذكية متكاملة تشمل الحاسبة العادية والعلمية، وحاسبة مؤشر كتلة الجسم، والتمويل العقاري، والرواتب، بواجهة عربية عصرية ومتجاوبة."
+  },
+  "image": "assets/images/calcnova.png",
+  "projectUrl": "projects/calcnova/index.html",
+  "githubUrl": "",
+  "category": "Utilities"
   }
 
 
