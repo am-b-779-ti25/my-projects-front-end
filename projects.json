@@ -233,7 +233,44 @@
     "projectUrl": "projects/responsive-form/index.html",
     "githubUrl": "",
     "category": "UI Design"
+  },
+
+
+  {
+    "id": 15,
+    "name": {
+      "en": "Internet Connection Checker",
+      "ar": "فاحص الاتصال بالإنترنت"
+    },
+    "description": {
+      "en": "A lightweight internet connection monitoring application that detects online and offline status in real time, displays connection troubleshooting instructions, and provides a reload button to refresh the page.",
+      "ar": "تطبيق خفيف لمراقبة اتصال الإنترنت، يكتشف حالة الاتصال والانقطاع في الوقت الفعلي، ويعرض إرشادات استكشاف مشكلات الاتصال، ويوفر زرًا لإعادة تحميل الصفحة."
+    },
+    "image": "assets/images/check-internet.png",
+    "projectUrl": "projects/check-internet/index.html",
+    "githubUrl": "",
+    "category": "Utilities"
+  },
+
+
+
+  {
+    "id": 16,
+    "name": {
+      "en": "Creative iPhone Landing Page",
+      "ar": "صفحة هبوط إبداعية لهاتف آيفون"
+    },
+    "description": {
+      "en": "A modern interactive iPhone 13 Pro Max product landing page featuring dynamic product image selection, changing background colors, responsive layouts, interactive navigation, and smooth hover animations.",
+      "ar": "صفحة هبوط تفاعلية عصرية لعرض هاتف iPhone 13 Pro Max، تتميز بإمكانية تغيير صور المنتج وألوان الخلفية بشكل ديناميكي، وتصميم متجاوب، وقائمة تنقل تفاعلية، وتأثيرات حركية سلسة."
+    },
+    "image": "assets/images/creative-landing-page.png",
+    "projectUrl": "projects/creative-landing-page/index.html",
+    "githubUrl": "",
+    "category": "UI Design"
   }
+
+
 
 
 

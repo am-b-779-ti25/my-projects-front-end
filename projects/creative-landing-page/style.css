@@ -1,0 +1,256 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: black;
+    min-height: 100vh;
+    min-height: 100svh;
+    width: 100%;
+    overflow: hidden;
+    padding-bottom: 100px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    width: min(80%, 1200px);
+    margin: 0 auto;
+    align-items: center;
+    gap: 24px;
+    padding: 20px 0;
+}
+
+.logo {
+    display: block;
+    width: 40px;
+    height: auto;
+}
+
+ul {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 8px 0;
+    list-style: none;
+}
+
+ul li {
+    display: inline-block;
+}
+
+ul li a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    width: min(80%, 1200px);
+    margin: auto;
+}
+
+.content .text {
+    width: 40%;
+    min-width: 0;
+    color: white;
+}
+
+.content .text h2 {
+    font-size: clamp(2rem, 4vw, 40px);
+    line-height: 1.15;
+    text-transform: uppercase;
+    overflow-wrap: anywhere;
+}
+
+.content .text p {
+    font-size: clamp(1rem, 1.5vw, 18px);
+    line-height: 1.6;
+    margin: 20px 0;
+}
+
+.content .text a {
+    display: inline-block;
+    text-decoration: none;
+    background-color: white;
+    color: black;
+    padding: 8px 15px;
+    border-radius: 20px;
+}
+
+.content .image {
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.content .image img {
+    display: block;
+    width: min(100%, 280px);
+    height: auto;
+    object-fit: contain;
+}
+
+.icons {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: min(90%, 520px);
+}
+
+.icons img {
+    display: block;
+    width: clamp(38px, 5vw, 50px);
+    max-width: 100%;
+    height: auto;
+    cursor: pointer;
+    transition: transform 0.5s;
+}
+
+.icons img:hover {
+    transform: scale(1.2);
+}
+
+/* Tablets and compact laptops */
+@media (max-width: 900px) {
+    header,
+    .content {
+        width: 88%;
+    }
+
+    header {
+        gap: 16px;
+    }
+
+    ul li a {
+        margin: 0 7px;
+        font-size: 0.95rem;
+    }
+
+    .content {
+        gap: 28px;
+    }
+
+    .content .text {
+        width: 50%;
+    }
+
+    .content .image {
+        width: 40%;
+    }
+}
+
+/* Phones */
+@media (max-width: 600px) {
+    .container {
+        min-height: 100vh;
+        min-height: 100svh;
+        padding: 0 0 105px;
+        overflow: visible;
+    }
+
+    header {
+        width: 90%;
+        padding: 18px 0;
+        align-items: flex-start;
+        gap: 14px;
+    }
+
+    .logo {
+        width: 36px;
+    }
+
+    header ul {
+        justify-content: flex-end;
+        gap: 8px 0;
+    }
+
+    ul li a {
+        margin: 0 0 0 12px;
+        font-size: 0.82rem;
+    }
+
+    .content {
+        width: 90%;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        gap: 24px;
+        padding: 28px 0 18px;
+    }
+
+    .content .text,
+    .content .image {
+        width: 100%;
+    }
+
+    .content .text h2 {
+        font-size: clamp(1.8rem, 8vw, 2.5rem);
+    }
+
+    .content .text p {
+        font-size: 0.98rem;
+        margin: 14px 0 20px;
+    }
+
+    .content .image img {
+        width: min(58vw, 220px);
+        max-height: 32vh;
+    }
+
+    .icons {
+        position: static;
+        transform: none;
+        width: 90%;
+        margin: 10px auto 18px;
+        gap: 12px;
+    }
+
+    .icons img {
+        width: clamp(36px, 10vw, 46px);
+    }
+}
+
+/* Very narrow phones */
+@media (max-width: 360px) {
+    header {
+        align-items: center;
+    }
+
+    ul li a {
+        margin-left: 8px;
+        font-size: 0.75rem;
+    }
+
+    .content {
+        padding-top: 18px;
+    }
+
+    .content .text h2 {
+        font-size: 1.7rem;
+    }
+
+    .icons {
+        gap: 8px;
+    }
+}
