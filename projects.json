@@ -268,7 +268,23 @@
     "projectUrl": "projects/creative-landing-page/index.html",
     "githubUrl": "",
     "category": "UI Design"
-  }
+  },
+
+  {
+  "id": 17,
+  "name": {
+    "en": "CRUDS Product Management System",
+    "ar": "نظام إدارة المنتجات CRUDS"
+  },
+  "description": {
+    "en": "A dynamic product management system built with HTML, CSS, and JavaScript, featuring complete CRUD operations (Create, Read, Update, Delete), product search by title and category, automatic price calculations, bulk product creation, and data persistence using LocalStorage.",
+    "ar": "نظام ديناميكي لإدارة المنتجات تم تطويره باستخدام HTML وCSS وJavaScript، يوفر عمليات الإضافة والعرض والتعديل والحذف، والبحث عن المنتجات حسب الاسم والتصنيف، وحساب الأسعار تلقائياً، وإضافة عدة منتجات، مع حفظ البيانات باستخدام LocalStorage."
+  },
+  "image": "assets/images/cruds.png",
+  "projectUrl": "projects/CRUDS/index.html",
+  "githubUrl": "",
+  "category": "Web Development"
+}
 
 
 
